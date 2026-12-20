@@ -1,0 +1,39 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Не игнорируем wrapper.jar (нужен для запуска проекта без установленного Maven)
+!.mvn/wrapper/maven-wrapper.jar
+
+### Gradle ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### Spring Boot / Секреты и локальные конфиги ###
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+.env
+*.log
+logs/
+
+### Системные файлы ОС ###
+.DS_Store
+Thumbs.db
