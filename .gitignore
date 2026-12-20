@@ -4,6 +4,7 @@
 *.iws
 *.ipr
 out/
+src/test/resources/
 
 ### Maven ###
 target/
