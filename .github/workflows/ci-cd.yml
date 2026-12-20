@@ -23,9 +23,7 @@ jobs:
           cache: maven
 
       - name: Run Unit & Integration Tests
-        env:
-          DOCKER_API_VERSION: "1.44"
-        run: mvn test -B
+        run: mvn test -B -Dapi.version=1.44
 
       - name: Build JAR package
         run: mvn package -DskipTests -B
